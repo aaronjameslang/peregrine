@@ -74,8 +74,8 @@ jobs:
 export default withNextra({
   output: 'export',
   images: { unoptimized: true },
-  basePath: '/peregrin',  // If deploying to github.io/peregrin
-  assetPrefix: '/peregrin/'
+  basePath: '/peregrine',  // If deploying to github.io/peregrine
+  assetPrefix: '/peregrine/'
 })
 ```
 

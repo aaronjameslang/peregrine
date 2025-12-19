@@ -1,4 +1,4 @@
-# Project Peregrin: AWS Perimeter Security
+# Project Peregrine: AWS Perimeter Security
 
 Documentation for understanding and hardening the internet-facing perimeter of AWS accounts, with a focus on small organisations vulnerable to Economic Denial of Service (EDoS) attacks.
 

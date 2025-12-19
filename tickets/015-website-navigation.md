@@ -34,7 +34,7 @@ Configure navigation structure with `_meta.json` files for sidebar and page orde
   },
   "scanner": {
     "title": "Scanner Tool",
-    "href": "https://github.com/user/peregrin/tree/main/scanner",
+    "href": "https://github.com/user/peregrine/tree/main/scanner",
     "newWindow": true
   }
 }

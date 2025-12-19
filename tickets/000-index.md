@@ -1,8 +1,8 @@
-# Peregrin Implementation Tickets
+# Peregrine Implementation Tickets
 
 ## Overview
 
-Implementation tickets for the Peregrin project:
+Implementation tickets for the Peregrine project:
 - **Scanner**: EDoS vulnerability scanning CLI tool
 - **Website**: Nextra documentation site
 

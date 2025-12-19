@@ -27,24 +27,24 @@ const config: DocsThemeConfig = {
   logo: (
     <>
       <svg width="24" height="24" viewBox="0 0 24 24">
-        {/* Peregrine falcon icon */}
+        {/* Peregrinee falcon icon */}
       </svg>
       <span style={{ marginLeft: '.4em', fontWeight: 700 }}>
-        Peregrin
+        Peregrine
       </span>
     </>
   ),
 
   project: {
-    link: 'https://github.com/user/peregrin'
+    link: 'https://github.com/user/peregrine'
   },
 
-  docsRepositoryBase: 'https://github.com/user/peregrin/tree/main/docs',
+  docsRepositoryBase: 'https://github.com/user/peregrine/tree/main/docs',
 
   footer: {
     text: (
       <span>
-        {new Date().getFullYear()} © Peregrin - AWS EDoS Protection
+        {new Date().getFullYear()} © Peregrine - AWS EDoS Protection
       </span>
     )
   },
@@ -53,14 +53,14 @@ const config: DocsThemeConfig = {
     <>
       <meta name="viewport" content="width=device-width, initial-scale=1.0" />
       <meta name="description" content="AWS perimeter security and EDoS protection documentation" />
-      <meta name="og:title" content="Peregrin - AWS EDoS Protection" />
+      <meta name="og:title" content="Peregrine - AWS EDoS Protection" />
       <link rel="icon" href="/favicon.ico" />
     </>
   ),
 
   useNextSeoProps() {
     return {
-      titleTemplate: '%s – Peregrin'
+      titleTemplate: '%s – Peregrine'
     }
   },
 

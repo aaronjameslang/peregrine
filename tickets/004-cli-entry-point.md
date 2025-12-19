@@ -19,18 +19,18 @@ Implement the command-line interface using Commander.js.
 
 ```bash
 # Basic usage
-npx peregrin scan
+npx peregrine scan
 
 # Full options
-npx peregrin scan \
+npx peregrine scan \
   --regions eu-west-1,eu-west-2 \
   --services api-gateway,lambda \
   --output ./reports \
   --format both
 
 # Help
-npx peregrin --help
-npx peregrin scan --help
+npx peregrine --help
+npx peregrine scan --help
 ```
 
 ## Options
