@@ -25,6 +25,7 @@ export default {
     type: 'separator',
     title: 'Managed Services'
   },
+  dynamodb: 'DynamoDB',
   'rds-aurora': 'RDS & Aurora',
   opensearch: 'OpenSearch',
   cognito: 'Cognito',
